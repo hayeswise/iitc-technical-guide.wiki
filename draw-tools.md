@@ -30,4 +30,8 @@ And at the end, run any installed hooks:
 This is typically followed by a call to the `save` method.
 
 ## drawTools.save
-(This code to this method is fairly short and it will take as many lines to describe it.)  `save` takes no inputs.  It iterates over each later in `drawnItems` (a Leaflet [FeatureGroup](http://leafletjs.com/reference-1.0.2.html#featuregroup)) and creates an essential data representation of the layers.  The data representation is an array of item objects (see the `drawTools.import description, above).  The data is the converted to a JSON string and then saved to the browser's [localStorage](https://developer.mozilla.org/en-US/docs/Web/API/Window/localStorage).  localStorage allows the layers (e.g., portal markers), to be saved between browser sessions.
+(This code to this method is fairly short and it will take as many lines to describe it.)  `save` takes no inputs.  It iterates over each later in `drawnItems` (a Leaflet [FeatureGroup](http://leafletjs.com/reference-1.0.2.html#featuregroup)) and creates an essential data representation of the layers.  The data representation is an array of item objects (see the `drawTools.import description, above).  The data is the converted to a JSON string and then saved to the browser's [localStorage](https://developer.mozilla.org/en-US/docs/Web/API/Window/localStorage).
+
+      localStorage['plugin-draw-tools-layer'] = JSON.stringify(data);
+
+localStorage allows the layers (e.g., portal markers), to be saved between browser sessions.
