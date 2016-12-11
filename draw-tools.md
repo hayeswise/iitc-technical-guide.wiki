@@ -36,4 +36,4 @@ _This code to this method is fairly short and it will take as many lines to desc
 
       localStorage['plugin-draw-tools-layer'] = JSON.stringify(data);
 
-localStorage allows the layers (e.g., portal markers), to be saved between browser sessions.
+`localStorage` allows the layers (e.g., portal markers), to be saved between browser sessions.
