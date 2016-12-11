@@ -30,7 +30,7 @@ And at the end, run any installed hooks:
 This is typically followed by a call to the `save` method.
 
 ## drawTools.save
-_(This code to this method is fairly short and it will take as many lines to describe it.)  _
+_This code to this method is fairly short and it will take as many lines to describe it._
 
 `save` takes no inputs.  It iterates over each later in `drawnItems` (a Leaflet [FeatureGroup](http://leafletjs.com/reference-1.0.2.html#featuregroup)) and creates an essential data representation of the layers.  The data representation is an array of item objects (see the `drawTools.import description, above).  The data is the converted to a JSON string and then saved to the browser's [localStorage](https://developer.mozilla.org/en-US/docs/Web/API/Window/localStorage).
 
