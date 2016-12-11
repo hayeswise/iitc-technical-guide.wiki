@@ -29,11 +29,22 @@ And at the end, run any installed hooks:
 
 This is typically followed by a call to the `save` method.
 
+## drawTools.load
+_This code to this method is really short and it will take as many lines to describe it._
+
+`load` gets the layer data from the last save to `window.localStorage` and calls `import` to load into `drawnItems` (a Leaflet [FeatureGroup](http://leafletjs.com/reference-1.0.2.html#featuregroup)) so that the items show up on the displayed map.
+
+If there was no error checking, the method could be done in a single line:
+
+    window.plugin.drawTools.import(JSON.parse(localStorage['plugin-draw-tools-layer'];
+
+The `draw-tools` solution simply claims the `'plugin-draw-tools-layer'` property in `window.localStorage` as its own.
+
 ## drawTools.save
 _This code to this method is fairly short and it will take as many lines to describe it._
 
-`save` takes no inputs.  It iterates over each later in `drawnItems` (a Leaflet [FeatureGroup](http://leafletjs.com/reference-1.0.2.html#featuregroup)) and creates an essential data representation of the layers.  The data representation is an array of item objects (see the `drawTools.import description, above).  The data is the converted to a JSON string and then saved to the browser's [localStorage](https://developer.mozilla.org/en-US/docs/Web/API/Window/localStorage).
+`save` takes no inputs.  It iterates over each later in `drawnItems` (a Leaflet [FeatureGroup](http://leafletjs.com/reference-1.0.2.html#featuregroup)) and creates an essential data representation of the layers.  The data representation is an array of item objects (see the `drawTools.import description, above).  The data is the converted to a JSON string and then saved to the browser's window.[localStorage](https://developer.mozilla.org/en-US/docs/Web/API/Window/localStorage).
 
       localStorage['plugin-draw-tools-layer'] = JSON.stringify(data);
 
-`localStorage` allows the layers (e.g., portal markers), to be saved between browser sessions.
+`localStorage` allows the layers (e.g., portal markers), to be saved between browser sessions. See `drawTools.load`.
