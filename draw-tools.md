@@ -6,6 +6,9 @@ This is a Leaflet [FeatureGroup](http://leafletjs.com/reference-1.0.2.html#featu
 
 FeatureGroup extends [LayerGroup](http://leafletjs.com/reference-1.0.2.html#layergroup) which provides methods for iteration, adding, and removing layers, among others.
 
+## window.localStorage['plugin-draw-tools-layer']
+The browser's `window.`[localStorage](https://developer.mozilla.org/en-US/docs/Web/API/Window/localStorage) object is used to store a JSON representation of the various draw-tool layers/items put on the map (e.g, markers, lines, etc).  `localStorage` allows the layers (e.g., portal markers), to be saved between browser sessions. See `drawTools.load` and `drawTools.save`.
+
 # Controls
 
 # drawTools Methods
