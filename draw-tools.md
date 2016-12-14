@@ -22,8 +22,24 @@ n|1+81*n|---
 See (Web Storage Support Test)[http://dev-test.nemikor.com/web-storage/support-test/]: "Strings in JavaScript are UTF-16, so each character requires two bytes of memory. This means that while many browsers have a 5 MB limit, you can only store 2.5 M characters."
 
 Also, remember that localStorage can also be used by other scripts.
-# Controls
 
+## item object
+The `item` object has the following structure:
+
+    item = {
+        type: 'marker', //or  'polyline', 'polygon', 'circle', 'marker'
+        color: '#868686, // optional color
+        latLng: [<latitude>, <longitude>] // or {lat: <latitude>, lng: <longitude>}
+        latLngs: [[<latitude>, <longitude>], ...] // or [{lat: <latitude>, lng: <longitude>}, ...]
+    }
+
+Either `latLng` or `latLngs` will be used depending on the `type`.
+Example marker:
+
+    {"type":"marker","latLng":{"lat":37.942069,"lng":-122.095984},"color":"#a24ac3"}
+
+# Controls
+TBD.
 # drawTools Methods
 There are various drawTools methods.  This sections describes some of them.
 ## drawTools.import
