@@ -19,8 +19,8 @@ There are various drawTools methods.  This sections describes some of them.
     item = {
         type: 'marker', //or  'polyline', 'polygon', 'circle', 'marker'
         color: '#868686, // optional color
-        latLng: [<latitude>, <longitude>] // or latLngs
-        latLngs: [[<latitude>, <longitude>], ...] // or latLng
+        latLng: [<latitude>, <longitude>] // or {lat: <latitude>, lng: <longitude>}
+        latLngs: [[<latitude>, <longitude>], ...] // or [{lat: <latitude>, lng: <longitude>}, ...]
     }
 A layer is added using
 
