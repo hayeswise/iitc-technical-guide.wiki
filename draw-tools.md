@@ -16,7 +16,8 @@ Num. Portals|Length|Example
 1|82|`[{"type":"marker","latLng":{"lat":37.942069,"lng":-122.095984},"color":"#a24ac3"}]`
 2|163|`[{"type":"marker","latLng":{"lat":37.942069,"lng":-122.095984},"color":"#a24ac3"},{"type":"marker","latLng":{"lat":37.934351,"lng":-122.068882},"color":"#AAAAAA"}]`
 5|405|`[{"type":"marker","latLng":{"lat":37.934351,"lng":-122.068882},"color":"#AAAAAA"},{"type":"marker","latLng":{"lat":37.942069,"lng":-122.095984},"color":"#a24ac3"},{"type":"marker","latLng":{"lat":37.931341,"lng":-122.059279},"color":"#AAAAAA"},{"type":"marker","latLng":{"lat":37.924678,"lng":-122.054915},"color":"#AAAAAA"},{"type":"marker","latLng":{"lat":37.922545,"lng":-122.04531},"color":"#AAAAAA"}]`
-n|2+n-1+n*80|None.``
+30,864|2,499,985|---
+n|2+n-1+n*80|---
 
 See (Web Storage Support Test)[http://dev-test.nemikor.com/web-storage/support-test/]: "Strings in JavaScript are UTF-16, so each character requires two bytes of memory. This means that while many browsers have a 5 MB limit, you can only store 2.5 M characters. "
 # Controls
