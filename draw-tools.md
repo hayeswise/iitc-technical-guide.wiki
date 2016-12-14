@@ -19,7 +19,9 @@ Num. Portals|Length|Example
 30,864|2,499,985|---
 n|2+n-1+n*80|---
 
-See (Web Storage Support Test)[http://dev-test.nemikor.com/web-storage/support-test/]: "Strings in JavaScript are UTF-16, so each character requires two bytes of memory. This means that while many browsers have a 5 MB limit, you can only store 2.5 M characters. "
+See (Web Storage Support Test)[http://dev-test.nemikor.com/web-storage/support-test/]: "Strings in JavaScript are UTF-16, so each character requires two bytes of memory. This means that while many browsers have a 5 MB limit, you can only store 2.5 M characters."
+
+Also, remember that localStorage can also be used by other scripts.
 # Controls
 
 # drawTools Methods
@@ -47,6 +49,7 @@ This is typically followed by a call to the `save` method.
 _This code to this method is really short and it will take as many lines to describe it._
 
 `load` gets the layer data from the last save to `window.localStorage` and calls `import` to load into `drawnItems` (a Leaflet [FeatureGroup](http://leafletjs.com/reference-1.0.2.html#featuregroup)) so that the items show up on the displayed map.
+
 
 If there was no error checking, the method could be done in a single line:
 
